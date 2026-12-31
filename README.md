@@ -22,6 +22,7 @@ A structured daily practice log (15–30 minutes/day) focused on real-world **SQ
 |---|---|---|---|---|
 | 01 | 2026-12-30 | Monthly Customer Cohort Retention Matrix | SQL | [day01_cohort_retention_sql](./days/2026-12/day01_cohort_retention_sql/) |
 | 02 | 2026-12-31 | Two-Proportion Z-Test & Campaign Uplift | Python / Stats | [day02_ab_test_power_and_lift](./days/2026-12/day02_ab_test_power_and_lift/) |
+| 03 | 2026-12-31 | Store 7-Day Rolling Sales & WoW Growth | SQL / Retail | [day03_rolling_7d_store_sales_sql](./days/2026-12/day03_rolling_7d_store_sales_sql/) |
 
 ---
 
